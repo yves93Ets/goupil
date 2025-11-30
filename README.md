@@ -118,6 +118,9 @@ Go to Google Search Console https://search.google.com/search-console/welcome
 Add your site and verify ownership.
 Submit your sitemap: https://yourdomain.com/sitemap.xml.
 
+### Additional Keywords (/French Canada)
+
+
 | Keyword                  | Volume | CPC   | PD  | SEO Difficulty |
 | ------------------------ | ------ | ----- | --- | -------------- |
 | maison                   | 13500  | 1.06  | 1   | 15             |
@@ -129,3 +132,13 @@ Submit your sitemap: https://yourdomain.com/sitemap.xml.
 | garantie gcr             | 720    | 0.90  | 10  | 20             |
 | constructeur québec      | 480    | 3.52  | 28  | 27             |
 | rénovation longueuil     | 320    | 15.70 | 24  | 5              |
+
+### Additional Keywords (English/ Canada)
+
+| Keyword          | Volume | CPC    | PD | SEO Difficulty |
+| ---------------- | ------ | ------ | -- | -------------- |
+| rbq license      | 1600   | 8.38   | 37 | 22             |
+| gcr construction | 320    | 1.57   | 8  | 12             |
+| home extension   | 320    | 13.24  | 41 | 28             |
+| residential work | 70     | 0.00   | 2  | 19             |
+| gcr warranty     | 10     | 0.00   | 5  | 20             |

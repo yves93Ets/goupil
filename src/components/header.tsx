@@ -32,10 +32,12 @@ export default function Header() {
             >
               <Image
                 src="/HabitaNuevaLogo.png"
-                alt="Habitat Nueva - entrepreneur général, rénovation maison, licence RBQ, garantie GCR, constructeur Québec"
+                alt="Goupil Construction - entrepreneur général, rénovation maison, licence RBQ, garantie GCR, constructeur Québec"
                 width={120}
                 height={32}
                 className="h-8 w-auto dark:invert"
+                priority
+                loading="eager"
               />
             </a>
           </div>

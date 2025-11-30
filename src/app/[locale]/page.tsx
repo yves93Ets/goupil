@@ -6,18 +6,22 @@ import Services from "../../components/services";
 import Projects from "../../components/projects";
 import Contact from "../../components/contact";
 import Footer from "../../components/foot";
+import { StructuredData } from "../../components/structured-data";
 
 export default async function LocaleHome({ params }: { params: Promise<{ locale: string }> }) {
-  await params; // Ensure params is awaited (even though we don't use it here)
+  const { locale } = await params;
   return (
-    <main className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white">
-      <Header />
-      <Hero />
-      <About />
-      <Services />
-      <Projects />
-      <Contact />
-      <Footer />
-    </main>
+    <>
+      <StructuredData locale={locale} />
+      <main className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white">
+        <Header />
+        <Hero />
+        <About />
+        <Services />
+        <Projects />
+        <Contact />
+        <Footer />
+      </main>
+    </>
   );
 }
