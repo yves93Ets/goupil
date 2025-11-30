@@ -1,22 +1,27 @@
 import React from "react";
-import Header from "../components/header";
-import Hero from "../components/hero";
-import About from "../components/about";
-import Services from "../components/services";
-import Projects from "../components/projects";
-import Contact from "../components/contact";
-import Footer from "../components/foot";
+import { redirect } from "next/navigation";
+import type { Metadata } from "next";
 
+export const metadata: Metadata = {
+  title: "Habitat Nueva - Professional Construction Services",
+  description: "Professional construction and renovation services. Building excellence since 1999.",
+  alternates: {
+    languages: {
+      en: "/en",
+      fr: "/fr",
+      "x-default": "/en",
+    },
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Habitat Nueva - Professional Construction Services",
+    description: "Professional construction and renovation services. Building excellence since 1999.",
+    type: "website",
+  },
+};
+
+// This page will be redirected by middleware, but we keep it for fallback
 export default function Home() {
-  return (
-    <main className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white">
-      <Header />
-      <Hero />
-      <About />
-      <Services />
-      <Projects />
-      <Contact />
-      <Footer />
-    </main>
-  );
+  // Fallback redirect in case middleware doesn't catch it
+  redirect("/en");
 }

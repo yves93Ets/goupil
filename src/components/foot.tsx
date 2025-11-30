@@ -19,7 +19,9 @@ export default function Footer() {
             </span>
           </div>
           <p className="text-gray-600 dark:text-gray-400 mb-4">
-            {t("footer.description")}
+            {t("footer.description")} | Entrepreneur général, rénovation salle
+            de bain, rénovation cuisine, agrandissement maison, licence RBQ,
+            garantie GCR, constructeur Québec, rénovation Longueuil.
           </p>
           <p className="text-gray-500 dark:text-gray-500 text-sm">
             {t("footer.copyright")}

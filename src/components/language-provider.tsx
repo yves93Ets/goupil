@@ -1,6 +1,7 @@
 "use client";
 
 import React, { createContext, useContext, useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 type Language = "en" | "fr";
 
@@ -64,6 +65,18 @@ const translations = {
         warehouse: {
           title: "Industrial Warehouse",
           category: "Industrial",
+        },
+        bathroom: {
+          title: "Modern Bathroom Renovation",
+          category: "Renovation",
+        },
+        kitchen: {
+          title: "Kitchen Renovation",
+          category: "Renovation",
+        },
+        extension: {
+          title: "Home Extension",
+          category: "Residential",
         },
       },
     },
@@ -135,6 +148,18 @@ const translations = {
           title: "Entrepôt Industriel",
           category: "Industriel",
         },
+        bathroom: {
+          title: "Rénovation de Salle de Bain Moderne",
+          category: "Rénovation",
+        },
+        kitchen: {
+          title: "Rénovation de Cuisine",
+          category: "Rénovation",
+        },
+        extension: {
+          title: "Agrandissement de Maison",
+          category: "Résidentiel",
+        },
       },
     },
     contact: {
@@ -172,13 +197,21 @@ const LanguageContext = createContext<LanguageContextType>({
 });
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguage] = useState<Language>("en");
+  const pathname = usePathname();
+  // Extract locale from pathname (e.g., /en/... or /fr/...)
+  const match = pathname.match(/^\/(en|fr)(\/|$)/);
+  const localeFromUrl = (match ? match[1] : "en") as Language;
+  
+  const [language, setLanguage] = useState<Language>(localeFromUrl);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
-    // You could also load the language from localStorage here if needed
-  }, []);
+    // Sync language with URL locale
+    if (localeFromUrl && localeFromUrl !== language) {
+      setLanguage(localeFromUrl);
+    }
+  }, [localeFromUrl]);
 
   // Debug language changes
   useEffect(() => {

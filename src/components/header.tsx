@@ -25,10 +25,14 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="#home" className="flex items-center space-x-2">
+            <a
+              href="#home"
+              className="flex items-center space-x-2"
+              aria-label="Accueil Goupil Construction, entrepreneur général, rénovation maison, licence RBQ, garantie GCR, constructeur Québec"
+            >
               <Image
                 src="/HabitaNuevaLogo.png"
-                alt="Habitat Nueva"
+                alt="Habitat Nueva - entrepreneur général, rénovation maison, licence RBQ, garantie GCR, constructeur Québec"
                 width={120}
                 height={32}
                 className="h-8 w-auto dark:invert"
@@ -58,7 +62,7 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-900 dark:text-white hover:text-red-500 dark:hover:text-red-400 transition-colors duration-200"
-                aria-label="Instagram"
+                aria-label="Instagram Goupil Construction, entrepreneur général, rénovation maison"
               >
                 <svg
                   className="w-5 h-5"
@@ -73,7 +77,7 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-200"
-                aria-label="Facebook"
+                aria-label="Facebook Goupil Construction, rénovation, licence RBQ"
               >
                 <svg
                   className="w-5 h-5"

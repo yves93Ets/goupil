@@ -110,4 +110,22 @@ Here’s how you could modernize it without overcomplicating:
 
 ---
 
-Would you like a starter layout wireframe or a Next.js + Tailwind starter template that mimics the Linear.app structure? I can generate one for you.
+## TODO
+
+Set Up Google Search Console
+
+Go to Google Search Console https://search.google.com/search-console/welcome  
+Add your site and verify ownership.
+Submit your sitemap: https://yourdomain.com/sitemap.xml.
+
+| Keyword                  | Volume | CPC   | PD  | SEO Difficulty |
+| ------------------------ | ------ | ----- | --- | -------------- |
+| maison                   | 13500  | 1.06  | 1   | 15             |
+| licence rbq              | 6600   | 6.27  | 47  | 47             |
+| entrepreneur général     | 3600   | 13.76 | 50  | 15             |
+| rénovation salle de bain | 2900   | 10.71 | 85  | 28             |
+| rénovation cuisine       | 1900   | 6.64  | 92  | 20             |
+| agrandissement maison    | 1000   | 10.96 | 70  | 13             |
+| garantie gcr             | 720    | 0.90  | 10  | 20             |
+| constructeur québec      | 480    | 3.52  | 28  | 27             |
+| rénovation longueuil     | 320    | 15.70 | 24  | 5              |
