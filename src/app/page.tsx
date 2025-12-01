@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Goupil Construction - Professional Construction Services",
+  title: "Habitat Nueva - Professional Construction Services",
   description: "Professional construction and renovation services. Building excellence since 1999.",
   alternates: {
     languages: {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Goupil Construction - Professional Construction Services",
+    title: "Habitat Nueva - Professional Construction Services",
     description: "Professional construction and renovation services. Building excellence since 1999.",
     type: "website",
   },

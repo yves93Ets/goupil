@@ -12,21 +12,24 @@ export function StructuredData({ locale }: StructuredDataProps) {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Goupil Construction",
+    name: "Habitat Nueva",
     alternateName: "Habitat Nueva",
     url: baseUrl,
     logo: `${baseUrl}/HabitaNuevaLogo.png`,
     description: isFrench
-      ? "Entrepreneur général avec licence RBQ et garantie GCR. Spécialisé en rénovation salle de bain, rénovation cuisine, agrandissement maison à Longueuil, Québec. Constructeur résidentiel et commercial."
-      : "General contractor with RBQ license and GCR warranty. Specializing in bathroom renovation, kitchen renovation, home extension in Longueuil, Quebec. Residential and commercial construction.",
+      ? "Entrepreneur général avec licence RBQ et garantie GCR. Spécialisé en rénovation salle de bain, rénovation cuisine, agrandissement maison à St-Jean-sur-Richelieu, Québec. Constructeur résidentiel et commercial."
+      : "General contractor with RBQ license and GCR warranty. Specializing in bathroom renovation, kitchen renovation, home extension in St-Jean-sur-Richelieu, Quebec. Residential and commercial construction.",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Longueuil",
+      streetAddress: "367 rue des Sarcelles",
+      addressLocality: "St-Jean-sur-Richelieu",
       addressRegion: "QC",
+      postalCode: "J2W 0H5",
       addressCountry: "CA",
     },
     contactPoint: {
       "@type": "ContactPoint",
+      telephone: "+1-514-516-3171",
       contactType: "Customer Service",
       availableLanguage: ["en", "fr"],
     },
@@ -41,24 +44,31 @@ export function StructuredData({ locale }: StructuredDataProps) {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${baseUrl}/#organization`,
-    name: "Goupil Construction",
+    name: "Habitat Nueva",
     image: `${baseUrl}/HabitaNuevaLogo.png`,
     description: isFrench
-      ? "Entrepreneur général avec licence RBQ et garantie GCR. Spécialisé en rénovation salle de bain, rénovation cuisine, agrandissement maison, construction résidentielle et commerciale à Longueuil, Québec."
-      : "General contractor with RBQ license and GCR warranty. Specializing in bathroom renovation, kitchen renovation, home extension, residential and commercial construction in Longueuil, Quebec.",
+      ? "Entrepreneur général avec licence RBQ et garantie GCR. Spécialisé en rénovation salle de bain, rénovation cuisine, agrandissement maison, construction résidentielle et commerciale à St-Jean-sur-Richelieu, Québec."
+      : "General contractor with RBQ license and GCR warranty. Specializing in bathroom renovation, kitchen renovation, home extension, residential and commercial construction in St-Jean-sur-Richelieu, Quebec.",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Longueuil",
+      streetAddress: "367 rue des Sarcelles",
+      addressLocality: "St-Jean-sur-Richelieu",
       addressRegion: "QC",
+      postalCode: "J2W 0H5",
       addressCountry: "CA",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: "45.5369",
-      longitude: "-73.5103",
+      latitude: "45.3074",
+      longitude: "-73.2620",
     },
     url: baseUrl,
-    telephone: "+1-XXX-XXX-XXXX", // Update with actual phone number
+    telephone: "+1-514-516-3171",
+    identifier: {
+      "@type": "PropertyValue",
+      name: "RBQ License",
+      value: "5713-6418-01",
+    },
     priceRange: "$$",
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
@@ -66,10 +76,20 @@ export function StructuredData({ locale }: StructuredDataProps) {
       opens: "08:00",
       closes: "17:00",
     },
-    areaServed: {
-      "@type": "City",
-      name: "Longueuil",
-    },
+    areaServed: [
+      {
+        "@type": "City",
+        name: "St-Jean-sur-Richelieu",
+      },
+      {
+        "@type": "City",
+        name: "Longueuil",
+      },
+      {
+        "@type": "State",
+        name: "Quebec",
+      },
+    ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: isFrench ? "Services de Construction" : "Construction Services",
@@ -112,7 +132,7 @@ export function StructuredData({ locale }: StructuredDataProps) {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Goupil Construction",
+    name: "Habitat Nueva",
     url: baseUrl,
     potentialAction: {
       "@type": "SearchAction",

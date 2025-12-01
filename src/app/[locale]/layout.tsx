@@ -13,8 +13,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const isFrench = locale === "fr";
 
   const title = isFrench
-    ? "Goupil Construction - Services de Construction Professionnels | Rénovation & Agrandissement"
-    : "Goupil Construction - Professional Construction Services | Renovation & Extension";
+    ? "Habitat Nueva - Services de Construction Professionnels | Rénovation & Agrandissement"
+    : "Habitat Nueva - Professional Construction Services | Renovation & Extension";
   
   const description = isFrench
     ? "Entrepreneur général avec licence RBQ et garantie GCR à Longueuil. Spécialisé en rénovation salle de bain, rénovation cuisine, agrandissement maison. Constructeur Québec. Excellence depuis 1999."
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       locale: isFrench ? "fr_CA" : "en_CA",
       alternateLocale: isFrench ? "en_CA" : "fr_CA",
       url: `${baseUrl}/${locale}`,
-      siteName: "Goupil Construction",
+      siteName: "Habitat Nueva",
       images: [
         {
           url: `${baseUrl}/HabitaNuevaLogo.png`,

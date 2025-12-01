@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] });
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://goupil.example.com";
 
 export const metadata: Metadata = {
-  title: "Goupil Construction - Professional Construction Services | Renovation & Extension",
+  title: "Habitat Nueva - Professional Construction Services | Renovation & Extension",
   description: "General contractor with RBQ license and GCR warranty in Longueuil. Specializing in bathroom renovation, kitchen renovation, home extension, residential work. Quebec builder. Building excellence since 1999.",
   keywords: "RBQ license, GCR construction, home extension, residential work, GCR warranty, construction, renovation, general contractor, Longueuil, kitchen renovation, bathroom renovation, Quebec builder, house renovation, residential construction",
   alternates: {
@@ -22,17 +22,17 @@ export const metadata: Metadata = {
     canonical: baseUrl,
   },
   openGraph: {
-    title: "Goupil Construction - Professional Construction Services",
-    description: "Professional construction and renovation services. Licensed general contractor with RBQ license, GCR warranty.",
+    title: "Habitat Nueva - Professional Construction Services",
+    description: "Probs. Licensed general contractor with RBQ license, GCR warranty.",
     type: "website",
     url: baseUrl,
-    siteName: "Goupil Construction",
+    siteName: "Habitat Nueva",
     images: [
       {
         url: `${baseUrl}/HabitaNuevaLogo.png`,
         width: 1200,
         height: 630,
-        alt: "Goupil Construction - Professional Construction Services",
+        alt: "Habitat Nueva - Professional Construction Services",
       },
     ],
     locale: "en_CA",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Goupil Construction - Professional Construction Services",
+    title: "Habitat Nueva - Professional Construction Services",
     description: "Professional construction and renovation services. Licensed general contractor with RBQ license, GCR warranty.",
     images: [`${baseUrl}/HabitaNuevaLogo.png`],
   },

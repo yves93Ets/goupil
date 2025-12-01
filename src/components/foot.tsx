@@ -19,10 +19,25 @@ export default function Footer() {
             </span>
           </div>
           <p className="text-gray-600 dark:text-gray-400 mb-4">
-            {t("footer.description")} | Entrepreneur général, rénovation salle
-            de bain, rénovation cuisine, agrandissement maison, licence RBQ,
-            garantie GCR, constructeur Québec, rénovation Longueuil.
+            {t("footer.description")}
           </p>
+          <div className="mb-4 space-y-2 text-gray-600 dark:text-gray-400 text-sm">
+            <p>
+              <strong>{t("footer.address")}:</strong> {t("footer.addressValue")}
+            </p>
+            <p>
+              <strong>{t("footer.phone")}:</strong>{" "}
+              <a
+                href="tel:+15145163171"
+                className="text-gray-600 dark:text-gray-400 hover:underline transition-colors"
+              >
+                {t("footer.phoneValue")}
+              </a>
+            </p>
+            <p>
+              <strong>{t("footer.rbqLicense")}:</strong> {t("footer.rbqValue")}
+            </p>
+          </div>
           <p className="text-gray-500 dark:text-gray-500 text-sm">
             {t("footer.copyright")}
           </p>
